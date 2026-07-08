@@ -5,4 +5,6 @@ mark2 = 90
 total = mark1 + mark2
 
 print("Student:", student)
-print("Total:", total)
+paverage = total / 2
+print("Average:", average)rint("Total:", total)
+ 
